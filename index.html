@@ -3,9 +3,553 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>iPhone 14 Pro</title>
+
+    <!-- Bootstrap 5 CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Basic custom styles with Graphite & Warm Gold theme and tailored media sizes -->
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Custom Graphite & Warm Gold color theme */
+        .theme-nav {
+            background-color: #1c1f24;
+        }
+
+        .theme-section-alt {
+            background-color: #f6f5f2;
+        }
+
+        .btn-theme {
+            background-color: #9c7a3c;
+            color: #ffffff;
+            border: none;
+        }
+
+        .btn-theme:hover {
+            background-color: #7d612e;
+            color: #ffffff;
+        }
+
+        .nav-pills .nav-link {
+            color: #1c1f24;
+        }
+
+        .nav-pills .nav-link.active {
+            background-color: #9c7a3c;
+            color: #ffffff;
+        }
+
+        .theme-table-head th {
+            background-color: #1c1f24;
+            color: #ffffff;
+        }
+
+        .theme-footer {
+            background-color: #141619;
+            color: #ffffff;
+        }
+
+        /* Starting hero carousel images: keep natural 16:9 proportion without heavy cropping */
+        .carousel-item {
+            background-color: #000000;
+        }
+
+        .carousel-img {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            max-height: 620px;
+            object-fit: cover;
+            object-position: center;
+        }
+
+        @media (max-width: 768px) {
+            .carousel-img {
+                aspect-ratio: auto;
+                height: 280px;
+            }
+        }
+
+        /* Portrait finish images inside storage cards (1306x1828) */
+        .card-img-top {
+            height: 300px;
+            width: 100%;
+            object-fit: contain;
+            background-color: #ffffff;
+            padding: 12px;
+        }
+
+        .product-card {
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Portrait phone finish images in gallery tabs */
+        .gallery-portrait-img {
+            height: 380px;
+            width: 100%;
+            object-fit: contain;
+            background-color: #ffffff;
+            border-radius: 6px;
+            padding: 10px;
+        }
+
+        /* Camera sample images (1960x1568) */
+        .gallery-sample-img {
+            height: 260px;
+            width: 100%;
+            object-fit: cover;
+            border-radius: 6px;
+        }
+
+        /* Video players and widescreen video frames (16:9) */
+        .gallery-video {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+            border-radius: 6px;
+            background-color: #000000;
+        }
+
+        .gallery-frame-img {
+            height: 240px;
+            width: 100%;
+            object-fit: cover;
+            border-radius: 6px;
+        }
+    </style>
 </head>
 <body>
-    
+
+    <!-- 1. Sticky Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark theme-nav sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-semibold" href="#home">iPhone 14 Pro</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#info">Overview</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#products">Models &amp; Storage</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#config">Specifications</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#imgGallery">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contactForm">Query</a>
+                    </li>
+                </ul>
+
+                <!-- Simple Search Box -->
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                    <button class="btn btn-outline-light" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. Hero Carousel -->
+    <section id="home">
+        <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+            <!-- Carousel Indicators -->
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+
+            <!-- Carousel Slides using local assets -->
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="./assets/Apple-iPhone-14-Pro-iPhone-14-Pro-Max-hero-220907_Full-Bleed-Image.jpg.xlarge_2x.jpg" class="d-block w-100 carousel-img" alt="iPhone 14 Pro hero view">
+                </div>
+                <div class="carousel-item">
+                    <img src="./assets/Apple-iPhone-14-Pro-iPhone-14-Pro-Max-back-camera-220907_inline.jpg.large_2x.jpg" class="d-block w-100 carousel-img" alt="iPhone 14 Pro back camera system">
+                </div>
+                <div class="carousel-item">
+                    <img src="./assets/Apple-iPhone-14-Pro-iPhone-14-Pro-Max-Fitness-Plus-220907_big.jpg.large_2x.jpg" class="d-block w-100 carousel-img" alt="iPhone 14 Pro display view">
+                </div>
+            </div>
+
+            <!-- Carousel Controls -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- 3. Key Information Section -->
+    <section id="info" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Key Information</h2>
+            <div class="row g-4">
+                <!-- Left Column -->
+                <div class="col-12 col-md-6">
+                    <ul class="list-group">
+                        <li class="list-group-item d-flex justify-content-between">
+                            <strong>Product Name:</strong>
+                            <span>iPhone 14 Pro</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between">
+                            <strong>Brand:</strong>
+                            <span>Apple</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between">
+                            <strong>Display:</strong>
+                            <span>6.1-inch Super Retina XDR with ProMotion</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between">
+                            <strong>Always-On Display:</strong>
+                            <span>Yes</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between">
+                            <strong>Dynamic Island:</strong>
+                            <span>Yes</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between">
+                            <strong>Chip:</strong>
+                            <span>A16 Bionic</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between">
+                            <strong>OS:</strong>
+                            <span>iOS</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between">
+                            <strong>Main Camera:</strong>
+                            <span>48MP Main</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between">
+                            <strong>Front Camera:</strong>
+                            <span>12MP TrueDepth</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Right Column -->
+                <div class="col-12 col-md-6">
+                    <ul class="list-group">
+                        <li class="list-group-item d-flex justify-content-between">
+                            <strong>Video:</strong>
+                            <span>Up to 4K Dolby Vision</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between">
+                            <strong>Battery:</strong>
+                            <span>Up to 23 hours video playback</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between">
+                            <strong>Connectivity:</strong>
+                            <span>5G, Wi-Fi 6, Bluetooth 5.3</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between">
+                            <strong>Port:</strong>
+                            <span>Lightning</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between">
+                            <strong>Water Resistance:</strong>
+                            <span>IP68</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between">
+                            <strong>Storage:</strong>
+                            <span>128GB, 256GB, 512GB, 1TB</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between">
+                            <strong>Colors:</strong>
+                            <span>Deep Purple, Gold, Silver, Space Black</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between">
+                            <strong>Material:</strong>
+                            <span>Surgical-grade stainless steel</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between">
+                            <strong>Manufacturer:</strong>
+                            <span>Apple Inc.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Storage / Variant Cards Section -->
+    <section id="products" class="py-5 theme-section-alt">
+        <div class="container">
+            <h2 class="text-center mb-4">Models &amp; Storage Options</h2>
+            <div class="row g-4">
+                <!-- 128GB Card -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card h-100 product-card">
+                        <img src="./assets/Apple-iPhone-14-Pro-iPhone-14-Pro-Max-deep-purple-220907-geo_inline.jpg.large_2x.jpg" class="card-img-top" alt="iPhone 14 Pro 128GB Deep Purple">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">128GB Model</h5>
+                            <p class="card-text">Standard storage option suitable for everyday apps, photos, and daily use.</p>
+                            <a href="#config" class="btn btn-theme mt-auto">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 256GB Card -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card h-100 product-card">
+                        <img src="./assets/Apple-iPhone-14-Pro-iPhone-14-Pro-Max-space-black-220907-geo_inline.jpg.large_2x.jpg" class="card-img-top" alt="iPhone 14 Pro 256GB Space Black">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">256GB Model</h5>
+                            <p class="card-text">Extra space for larger photo libraries, downloaded media, and 4K videos.</p>
+                            <a href="#config" class="btn btn-theme mt-auto">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 512GB Card -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card h-100 product-card">
+                        <img src="./assets/Apple-iPhone-14-Pro-iPhone-14-Pro-Max-gold-220907-geo_inline.jpg.large_2x.jpg" class="card-img-top" alt="iPhone 14 Pro 512GB Gold">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">512GB Model</h5>
+                            <p class="card-text">High capacity storage for ProRAW photos, long video recordings, and heavy apps.</p>
+                            <a href="#config" class="btn btn-theme mt-auto">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 1TB Card -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card h-100 product-card">
+                        <img src="./assets/Apple-iPhone-14-Pro-iPhone-14-Pro-Max-silver-220907-geo_inline.jpg.large_2x.jpg" class="card-img-top" alt="iPhone 14 Pro 1TB Silver">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">1TB Model</h5>
+                            <p class="card-text">Maximum storage option designed for ProRes video files and large media archives.</p>
+                            <a href="#config" class="btn btn-theme mt-auto">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Full Specifications Table -->
+    <section id="config" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Technical Specifications</h2>
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered">
+                    <thead class="theme-table-head">
+                        <tr>
+                            <th scope="col">Feature</th>
+                            <th scope="col">Details</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Display</td>
+                            <td>6.1-inch Super Retina XDR OLED, ProMotion (120Hz), Always-On Display</td>
+                        </tr>
+                        <tr>
+                            <td>Resolution</td>
+                            <td>2556 x 1179 pixels at 460 ppi</td>
+                        </tr>
+                        <tr>
+                            <td>Chip</td>
+                            <td>A16 Bionic chip (6-core CPU, 5-core GPU, 16-core Neural Engine)</td>
+                        </tr>
+                        <tr>
+                            <td>Cameras</td>
+                            <td>48MP Main, 12MP Ultra Wide, 12MP Telephoto, 12MP TrueDepth Front</td>
+                        </tr>
+                        <tr>
+                            <td>Dimensions</td>
+                            <td>147.5 mm x 71.5 mm x 7.85 mm</td>
+                        </tr>
+                        <tr>
+                            <td>Weight</td>
+                            <td>206 grams</td>
+                        </tr>
+                        <tr>
+                            <td>Sensors</td>
+                            <td>Face ID, LiDAR Scanner, Barometer, High dynamic range gyro, Accelerometer, Proximity sensor</td>
+                        </tr>
+                        <tr>
+                            <td>Connectivity</td>
+                            <td>5G, Gigabit LTE, Wi-Fi 6, Bluetooth 5.3, NFC, Lightning port</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Image & Video Gallery Tabs -->
+    <section id="imgGallery" class="py-5 theme-section-alt">
+        <div class="container">
+            <h2 class="text-center mb-4">Image &amp; Video Gallery</h2>
+
+            <!-- Pill Navigation Tabs -->
+            <ul class="nav nav-pills justify-content-center mb-4" id="galleryTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="purple-black-tab" data-bs-toggle="pill" data-bs-target="#purpleBlack" type="button" role="tab" aria-controls="purpleBlack" aria-selected="true">Deep Purple &amp; Space Black</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="gold-silver-tab" data-bs-toggle="pill" data-bs-target="#goldSilver" type="button" role="tab" aria-controls="goldSilver" aria-selected="false">Gold &amp; Silver</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="camera-tab" data-bs-toggle="pill" data-bs-target="#cameraSamples" type="button" role="tab" aria-controls="cameraSamples" aria-selected="false">Camera Samples</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="videos-tab" data-bs-toggle="pill" data-bs-target="#videos" type="button" role="tab" aria-controls="videos" aria-selected="false">Videos</button>
+                </li>
+            </ul>
+
+            <!-- Tab Content -->
+            <div class="tab-content" id="galleryTabsContent">
+                <!-- Deep Purple & Space Black Tab -->
+                <div class="tab-pane fade show active" id="purpleBlack" role="tabpanel" aria-labelledby="purple-black-tab">
+                    <div class="row g-3">
+                        <div class="col-12 col-md-6">
+                            <img src="./assets/Apple-iPhone-14-Pro-iPhone-14-Pro-Max-deep-purple-220907-geo_inline.jpg.large_2x.jpg" class="gallery-portrait-img" alt="iPhone 14 Pro Deep Purple">
+                        </div>
+                        <div class="col-12 col-md-6">
+                            <img src="./assets/Apple-iPhone-14-Pro-iPhone-14-Pro-Max-space-black-220907-geo_inline.jpg.large_2x.jpg" class="gallery-portrait-img" alt="iPhone 14 Pro Space Black">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gold & Silver Tab -->
+                <div class="tab-pane fade" id="goldSilver" role="tabpanel" aria-labelledby="gold-silver-tab">
+                    <div class="row g-3">
+                        <div class="col-12 col-md-6">
+                            <img src="./assets/Apple-iPhone-14-Pro-iPhone-14-Pro-Max-gold-220907-geo_inline.jpg.large_2x.jpg" class="gallery-portrait-img" alt="iPhone 14 Pro Gold">
+                        </div>
+                        <div class="col-12 col-md-6">
+                            <img src="./assets/Apple-iPhone-14-Pro-iPhone-14-Pro-Max-silver-220907-geo_inline.jpg.large_2x.jpg" class="gallery-portrait-img" alt="iPhone 14 Pro Silver">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Camera Samples Tab -->
+                <div class="tab-pane fade" id="cameraSamples" role="tabpanel" aria-labelledby="camera-tab">
+                    <div class="row g-3">
+                        <div class="col-12 col-md-4">
+                            <img src="./assets/Apple-iPhone-14-Pro-iPhone-14-Pro-Max-SOiP-main-1x-color-220907_big.jpg.large_2x.jpg" class="gallery-sample-img" alt="1x Main Camera Sample">
+                            <p class="text-center mt-2 mb-0 small text-muted">1x Main Camera</p>
+                        </div>
+                        <div class="col-12 col-md-4">
+                            <img src="./assets/Apple-iPhone-14-Pro-iPhone-14-Pro-Max-SOiP-main-2x-portrait-mode-220907_big.jpg.large_2x.jpg" class="gallery-sample-img" alt="2x Portrait Mode Sample">
+                            <p class="text-center mt-2 mb-0 small text-muted">2x Portrait Mode</p>
+                        </div>
+                        <div class="col-12 col-md-4">
+                            <img src="./assets/Apple-iPhone-14-Pro-iPhone-14-Pro-Max-SOiP-ultra-wide-macro-220907_big.jpg.large_2x.jpg" class="gallery-sample-img" alt="Ultra Wide Macro Sample">
+                            <p class="text-center mt-2 mb-0 small text-muted">Ultra Wide Macro</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Videos & Video Frames Tab -->
+                <div class="tab-pane fade" id="videos" role="tabpanel" aria-labelledby="videos-tab">
+                    <div class="row g-4">
+                        <div class="col-12 col-md-4">
+                            <video class="gallery-video" controls muted playsinline poster="./assets/videoframe_3128.png">
+                                <source src="./assets/large_2x.mp4" type="video/mp4">
+                            </video>
+                            <p class="text-center mt-2 mb-0 small text-muted">Feature Video 1</p>
+                        </div>
+                        <div class="col-12 col-md-4">
+                            <video class="gallery-video" controls muted playsinline poster="./assets/videoframe_3962.png">
+                                <source src="./assets/large_2x (1).mp4" type="video/mp4">
+                            </video>
+                            <p class="text-center mt-2 mb-0 small text-muted">Feature Video 2</p>
+                        </div>
+                        <div class="col-12 col-md-4">
+                            <video class="gallery-video" controls muted playsinline poster="./assets/videoframe_3128.png">
+                                <source src="./assets/large_2x (2).mp4" type="video/mp4">
+                            </video>
+                            <p class="text-center mt-2 mb-0 small text-muted">Feature Video 3</p>
+                        </div>
+                    </div>
+
+                    <!-- Widescreen Video Stills -->
+                    <div class="row g-3 mt-3">
+                        <div class="col-12 col-md-6">
+                            <img src="./assets/videoframe_3128.png" class="gallery-frame-img" alt="Video frame highlight 1">
+                        </div>
+                        <div class="col-12 col-md-6">
+                            <img src="./assets/videoframe_3962.png" class="gallery-frame-img" alt="Video frame highlight 2">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Query Form Section -->
+    <section id="contactForm" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Have a Query?</h2>
+            <div class="row justify-content-center">
+                <div class="col-12 col-md-8 col-lg-6">
+                    <form>
+                        <!-- Email Input -->
+                        <div class="form-floating mb-3">
+                            <input type="email" class="form-control" id="userEmail" placeholder="name@example.com" required>
+                            <label for="userEmail">Email address</label>
+                        </div>
+
+                        <!-- Select Dropdown -->
+                        <div class="form-floating mb-3">
+                            <select class="form-select" id="queryTopic" aria-label="Query topic">
+                                <option value="storage" selected>Storage Query</option>
+                                <option value="camera-display">Camera &amp; Display</option>
+                                <option value="general">General Info</option>
+                            </select>
+                            <label for="queryTopic">Select Topic</label>
+                        </div>
+
+                        <!-- Question Textarea -->
+                        <div class="form-floating mb-3">
+                            <textarea class="form-control" placeholder="Write your question here" id="userMessage" style="height: 120px" required></textarea>
+                            <label for="userMessage">Your Question</label>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-theme">Send</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="theme-footer text-center py-3">
+        <div class="container">
+            <p class="mb-0">Created by Hrutik Sawant | Batch 106</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
